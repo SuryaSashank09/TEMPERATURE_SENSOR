@@ -9,7 +9,6 @@
 [![Arduino](https://img.shields.io/badge/Board-Arduino%20Uno-teal?style=for-the-badge&logo=arduino)](.)
 [![Sensor](https://img.shields.io/badge/Sensor-LM35-blue?style=for-the-badge)](.)
 [![Language](https://img.shields.io/badge/Language-C%2B%2B%20%2F%20Arduino-orange?style=for-the-badge)](.)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -155,7 +154,3 @@ void loop() {
 - Build a web dashboard using **ESP8266 WiFi** module
 
 ---
-
-## 📄 License
-
-MIT © 2026
